@@ -4,8 +4,8 @@ import joblib
 import numpy as np
 
 # Load model & scaler
-model = joblib.load("weather_model.joblib")
-scaler = joblib.load("scaler.joblib")
+model = joblib.load("./weather_model.joblib")
+scaler = joblib.load("./scaler.joblib")
 
 # Initialize FastAPI
 app = FastAPI(title="Weather Prediction API")
